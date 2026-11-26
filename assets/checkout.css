@@ -1,0 +1,3 @@
+.apifirme-company-hidden { display: none !important; }
+.apifirme-note { display: block; margin-top: .35em; font-size: .9em; }
+.apifirme-note.is-warning { color: #b32d2e; }
